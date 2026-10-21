@@ -5,19 +5,19 @@
   ********************************************/
   // [Ctrl + O] terminal に focus がないとき terminal に focus を移す
   {
-    "key": "ctrl+o",
+    "key": "ctrl+;",
     "command": "workbench.action.terminal.focus",
     "when": "!terminalFocus && !panelFocus && !auxiliaryBarFocus"
   },
   // [Ctrl + O] terminal に focus　があるとき editor に focus を移す
   {
-    "key": "ctrl+o",
+    "key": "ctrl+;",
     "command": "workbench.action.focusActiveEditorGroup",
     "when": "terminalFocus"
   },
   // [Ctrl + O] secondary sidebar に focus　があるとき editor に focus を移す
   {
-    "key": "ctrl+o",
+    "key": "ctrl+;",
     "command": "workbench.action.focusActiveEditorGroup",
     "when": "auxiliaryBarFocus"
   },
@@ -42,6 +42,11 @@
   /*******************************************
   / sidebar view
   ********************************************/
+  // [Ctrl + Shift + E] sideBar view の Explorer に移動する
+  {
+    "key": "ctrl+shift+e",
+    "command": "workbench.files.action.focusFilesExplorer",
+  },
   // [Ctrl + Shift + T] sideBar view の Testing に移動する
   {
     "key": "ctrl+shift+t",
@@ -73,7 +78,7 @@
     "command": "chatgpt.sidebarSecondaryView.focus"
   },
   /*******************************************
-  / other
+  / CopyPathWithLineNumber
   ********************************************/
   // [Ctrl + Shift + C] tasks で定義した CopyPathWithLineNumber を実行する
   {
@@ -82,6 +87,9 @@
     "args": "CopyPathWithLineNumber",
     "when": "editorTextFocus"
   },
+  /*******************************************
+  / other
+  ********************************************/
   // [Ctrl + Shift + R] Reload Window を実行する
   {
     "key": "ctrl+shift+r",

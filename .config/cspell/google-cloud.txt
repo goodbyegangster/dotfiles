@@ -1,5 +1,6 @@
 Codelab
 Codelabs
 Colab
+developerconnect
 Lakehouse
 workloadidentity

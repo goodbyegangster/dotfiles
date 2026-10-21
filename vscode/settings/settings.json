@@ -168,6 +168,11 @@
       "path": "~/dotfiles/.config/cspell/common.txt",
       "addWords": true,
     },
+    "dataform": {
+      "name": "dataform",
+      "path": "~/dotfiles/.config/cspell/dataform.txt",
+      "addWords": true,
+    },
     "dbt": {
       "name": "dbt",
       "path": "~/dotfiles/.config/cspell/dbt.txt",
@@ -417,6 +422,7 @@
   "[markdown]": {
     "editor.tabSize": 2,
     "editor.insertSpaces": true,
+    "editor.tabCompletion": "onlySnippets",
     "editor.defaultFormatter": "davidanson.vscode-markdownlint",
     "editor.formatOnSave": true,
     "files.trimTrailingWhitespace": false,
@@ -647,4 +653,5 @@
       }
     ]
   },
+  "githubPullRequests.createOnPublishBranch": "never",
 }
