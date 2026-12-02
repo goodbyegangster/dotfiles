@@ -26,8 +26,7 @@ chsh -s "$BREW_BASH"
 ターミナルを開き直して、バージョンを確認する。
 
 ```sh
-echo "$SHELL"
-bash --version
+echo "$BASH_VERSION"
 ```
 
 ### 補完
