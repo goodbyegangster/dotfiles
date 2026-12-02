@@ -316,6 +316,10 @@
   / GitHub
   ***************************************************/
   "editor.inlineSuggest.enabled": false, // https://docs.github.com/en/copilot/how-tos/configure-personal-settings/configure-in-ide#enabling-or-disabling-github-copilot-inline-suggestions
+  "githubPullRequests.createOnPublishBranch": "never",
+  "github.copilot.enable": {
+    "*": false,
+  },
   /**************************************************
   / Go
   ***************************************************/
@@ -654,5 +658,4 @@
       }
     ]
   },
-  "githubPullRequests.createOnPublishBranch": "never",
 }
