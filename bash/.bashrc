@@ -109,11 +109,11 @@ fi
 # this, if it's already enabled in /etc/bash.bashrc and /etc/profile
 # sources /etc/bash.bashrc).
 if ! shopt -oq posix; then
-  if [ -f /usr/share/bash-completion/bash_completion ]; then
+  if [[ -f /usr/share/bash-completion/bash_completion ]]; then
     . /usr/share/bash-completion/bash_completion
-  elif [ -f /etc/bash_completion ]; then
+  elif [[ -f /etc/bash_completion ]]; then
     . /etc/bash_completion
-  elif [ -f /opt/homebrew/etc/profile.d/bash_completion.sh ]; then
+  elif [[ -f /opt/homebrew/etc/profile.d/bash_completion.sh ]]; then
     . /opt/homebrew/etc/profile.d/bash_completion.sh
   fi
 fi
@@ -141,12 +141,12 @@ fi
 # You may want to put all your additions into a separate file like
 # ~/.bash_aliases, instead of adding them here directly.
 # See /usr/share/doc/bash-doc/examples in the bash-doc package.
-if [ -f "$HOME/.bash_aliases" ]; then
+if [[ -f "$HOME/.bash_aliases" ]]; then
     . "$HOME/.bash_aliases"
 fi
 
 # git 管理したくない設定を ~/.bash_aliases.local に分離
-if [ -f "$HOME/.bash_aliases.local" ]; then
+if [[ -f "$HOME/.bash_aliases.local" ]]; then
     . "$HOME/.bash_aliases.local"
 fi
 
@@ -156,7 +156,7 @@ case ":$PATH:" in
     *) PATH="$HOME/.local/bin:$PATH" ;;
 esac
 
-if [ -f "$HOME/.local/bin/env" ]; then
+if [[ -f "$HOME/.local/bin/env" ]]; then
     . "$HOME/.local/bin/env"
 fi
 
@@ -164,6 +164,6 @@ fi
 # Secrets
 # ----------------------------------------------------------------
 # Google Developer Knowledge API の MCP Server を利用するための API Key
-if [ -f "$HOME/dotfiles/.config/secrets/google-developer-knowledge.env" ]; then
+if [[ -f "$HOME/dotfiles/.config/secrets/google-developer-knowledge.env" ]]; then
     source "$HOME/dotfiles/.config/secrets/google-developer-knowledge.env"
 fi

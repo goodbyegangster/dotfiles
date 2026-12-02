@@ -3,19 +3,19 @@
   /*******************************************
   / editor / terminal
   ********************************************/
-  // [Ctrl + O] terminal に focus がないとき terminal に focus を移す
+  // [Ctrl + ;] terminal に focus がないとき terminal に focus を移す
   {
     "key": "ctrl+;",
     "command": "workbench.action.terminal.focus",
     "when": "!terminalFocus && !panelFocus && !auxiliaryBarFocus"
   },
-  // [Ctrl + O] terminal に focus　があるとき editor に focus を移す
+  // [Ctrl + ;] terminal に focus　があるとき editor に focus を移す
   {
     "key": "ctrl+;",
     "command": "workbench.action.focusActiveEditorGroup",
     "when": "terminalFocus"
   },
-  // [Ctrl + O] secondary sidebar に focus　があるとき editor に focus を移す
+  // [Ctrl + ;] secondary sidebar に focus　があるとき editor に focus を移す
   {
     "key": "ctrl+;",
     "command": "workbench.action.focusActiveEditorGroup",
@@ -88,6 +88,13 @@
     "when": "editorTextFocus"
   },
   /*******************************************
+  / extension: Project Manager
+  ********************************************/
+  {
+    "key": "shift+cmd+p",
+    "command": "projectManager.listProjectsNewWindow"
+  },
+  /*******************************************
   / other
   ********************************************/
   // [Ctrl + Shift + R] Reload Window を実行する
@@ -109,5 +116,5 @@
       "text": "\u001b\r"
     },
     "when": "terminalFocus"
-  }
+  },
 ]
