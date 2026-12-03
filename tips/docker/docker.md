@@ -44,7 +44,6 @@ brew services start colima
 
 ```sh
 brew services list
-colima status
 ```
 
 [Does Colima support autostart? | Colima](https://colima.run/docs/faq/#does-colima-support-autostart)
