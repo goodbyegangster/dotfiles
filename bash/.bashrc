@@ -118,6 +118,12 @@ if ! shopt -oq posix; then
   fi
 fi
 
+# macOS の security コマンド用補完を読み込む。
+if [[ -x /usr/bin/security ]]; then
+    # shellcheck source=completion/security.bash
+    . "$(dirname -- "$(realpath -- "${BASH_SOURCE[0]}")")/completion/security.bash"
+fi
+
 # ----------------------------------------------------------------
 # mise configuration
 # ----------------------------------------------------------------
