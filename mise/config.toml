@@ -35,7 +35,8 @@ yq = "latest"
 "npm:@box/cli" = "latest"
 "npm:@dataform/cli" = "latest"
 "npm:@google/clasp" = "latest"
-"npm:@mermaid-js/mermaid-cli" = "latest"
+# chromium-bidi 157.x+ is manually published without npm provenance (aube trustPolicy=no-downgrade)
+"npm:@mermaid-js/mermaid-cli" = { version = "latest", trust_policy_excludes = ["chromium-bidi@157.0.8090-0"] }
 "npm:aws-cdk" = "latest"
 "npm:create-vite" = "latest"
 "npm:html-validate" = "latest"

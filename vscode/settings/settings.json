@@ -14,6 +14,8 @@
   / terminal
   ***************************************************/
   "terminal.integrated.scrollback": 5000,
+  "terminal.integrated.mouseWheelScrollSensitivity": 3,
+  "terminal.integrated.gpuAcceleration": "off",
   // Windows (WSL) 向け
   "terminal.integrated.profiles.windows": {
     "PowerShell": {
@@ -657,5 +659,5 @@
         }
       }
     ]
-  },
+  }
 }
