@@ -42,11 +42,6 @@
   /*******************************************
   / sidebar view
   ********************************************/
-  // [Ctrl + Shift + E] sideBar view の Explorer に移動する
-  {
-    "key": "ctrl+shift+e",
-    "command": "workbench.files.action.focusFilesExplorer",
-  },
   // [Ctrl + Shift + T] sideBar view の Testing に移動する
   {
     "key": "ctrl+shift+t",

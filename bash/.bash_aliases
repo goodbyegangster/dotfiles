@@ -242,3 +242,12 @@ function textlint() {
 	--config "$HOME/dotfiles/.config/textlint/config.json" \
 	"$@"
 }
+
+#####################################################
+# VSCode
+#####################################################
+# Manually configure PATH (macOS で code コマンドを有効にするため必要)
+# https://code.visualstudio.com/docs/setup/mac#_manually-configure-path
+if [[ -d "/Applications/Visual Studio Code.app/Contents/Resources/app/bin" ]]; then
+	export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
+fi
