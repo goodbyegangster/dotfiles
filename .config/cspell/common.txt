@@ -29,6 +29,7 @@ dorzey
 dotfiles
 duckdb
 ecommerce
+Embulk
 Entra
 envrc
 errorhandling
