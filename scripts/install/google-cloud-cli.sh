@@ -7,6 +7,10 @@
 #
 set -Eeuo pipefail
 
+# gcloud が macOS で推奨する Python のバージョン。
+# google-cloud-sdk/lib/googlecloudsdk/core/updater/python_manager.py の PYTHON_VERSION に合わせる。
+readonly GCLOUD_PYTHON_VERSION="3.14"
+
 # Google Cloud CLI を tarball からインストールする(macOS)。
 install_macos() {
 	local arch
@@ -22,6 +26,18 @@ install_macos() {
 			exit 1
 			;;
 	esac
+
+	# macOS 標準の Python 3.9 では install.sh の bootstrapping が失敗するため、
+	# gcloud が推奨するバージョンの Python を uv で事前に用意し、install.sh に渡す。
+	# install.sh は同じ Python から ~/.config/gcloud/virtenv を作成し、gcloud は実行時にそれを使う。
+	# uv は mise で管理しているため、mise のインストール後に実行する。
+	if ! command -v uv &>/dev/null; then
+		echo "uv is required. install it with mise first." >&2
+		exit 1
+	fi
+	uv python install "$GCLOUD_PYTHON_VERSION"
+	export CLOUDSDK_PYTHON
+	CLOUDSDK_PYTHON="$(uv python find --managed-python "$GCLOUD_PYTHON_VERSION")"
 
 	archive_file="google-cloud-cli-darwin-${arch}.tar.gz"
 	download_url="https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/${archive_file}"
